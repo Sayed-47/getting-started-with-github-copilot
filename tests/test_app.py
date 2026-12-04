@@ -95,3 +95,4 @@ def test_unregister_unknown_participant_returns_404(client):
     # Assert
     assert response.status_code == 404
     assert response.json()["detail"] == "Student is not signed up"
+ 
